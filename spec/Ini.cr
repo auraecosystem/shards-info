@@ -1,0 +1,5 @@
+DATABASE_URL=postgres://postgres:postgres@localhost/shards_info_test
+POSTGRES_HOST=localhost
+POSTGRES_USER=postgres
+POSTGRES_PASSWORD=postgres
+POSTGRES_DB=postgres
